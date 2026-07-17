@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "klijent_id": 2,
+    "trener_id": 3,
+    "poruka": "hocu da treniram",
+    "status": "prihvacen"
+  },
+  {
+    "id": 2,
+    "klijent_id": 2,
+    "trener_id": 4,
+    "poruka": "hocu da rentn",
+    "status": "odbijen"
+  },
+  {
+    "id": 3,
+    "klijent_id": 5,
+    "trener_id": 3,
+    "poruka": "h",
+    "status": "prihvacen"
+  },
+  {
+    "id": 4,
+    "klijent_id": 5,
+    "trener_id": 4,
+    "poruka": "",
+    "status": "prihvacen"
+  }
+]

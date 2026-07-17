@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "naziv": "Potisak sa klupe",
+    "opis": "3 tačke oslonca, kontrolisan spust",
+    "trener_id": 2,
+    "sprava_id": 1,
+    "rekvizit_ids": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "naziv": "Biceps pregib",
+    "opis": "Laktovi uz telo",
+    "trener_id": 2,
+    "sprava_id": null,
+    "rekvizit_ids": [
+      1
+    ]
+  }
+]

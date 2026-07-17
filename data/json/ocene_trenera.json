@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "klijent_id": 5,
+    "vrednost": 1,
+    "komentar": "uzas",
+    "trener_id": 3
+  },
+  {
+    "id": 2,
+    "klijent_id": 5,
+    "vrednost": 5,
+    "komentar": "super",
+    "trener_id": 4
+  },
+  {
+    "id": 3,
+    "klijent_id": 2,
+    "vrednost": 3,
+    "komentar": "",
+    "trener_id": 3
+  }
+]

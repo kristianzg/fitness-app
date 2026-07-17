@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "naziv": "Bicep curl",
+    "opis": "Uzeti bucicu i onda raditi pokret gore dole",
+    "trener_id": 3,
+    "sprava_id": 2,
+    "rekvizit_ids": []
+  },
+  {
+    "id": 2,
+    "naziv": "sklek",
+    "opis": "3x5 sklekovi",
+    "trener_id": 4,
+    "sprava_id": null,
+    "rekvizit_ids": [
+      2
+    ]
+  },
+  {
+    "id": 3,
+    "naziv": "Bench press",
+    "opis": "100 kila",
+    "trener_id": 3,
+    "sprava_id": 1,
+    "rekvizit_ids": []
+  }
+]

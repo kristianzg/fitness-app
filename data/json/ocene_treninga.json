@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "klijent_id": 2,
+    "vrednost": 2,
+    "komentar": "uzass like nemojte kod njega trenirat",
+    "trening_id": 1
+  },
+  {
+    "id": 2,
+    "klijent_id": 5,
+    "vrednost": 1,
+    "komentar": "",
+    "trening_id": 2
+  },
+  {
+    "id": 3,
+    "klijent_id": 5,
+    "vrednost": 1,
+    "komentar": "",
+    "trening_id": 3
+  }
+]

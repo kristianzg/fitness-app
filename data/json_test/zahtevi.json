@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "klijent_id": 3,
+    "trener_id": 2,
+    "poruka": "Želim da treniram.",
+    "status": "prihvacen"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "naziv": "Push dan",
+    "trener_id": 3,
+    "klijent_id": 2,
+    "datum": "16.7.2026",
+    "stavke": [
+      {
+        "vezba_id": 1,
+        "broj_serija": 3,
+        "broj_ponavljanja": 10,
+        "napomena": ""
+      },
+      {
+        "vezba_id": 3,
+        "broj_serija": 3,
+        "broj_ponavljanja": 5,
+        "napomena": ""
+      }
+    ],
+    "napomena": "Pazi na povrede"
+  },
+  {
+    "id": 2,
+    "naziv": "trening dan 1",
+    "trener_id": 4,
+    "klijent_id": 5,
+    "datum": "sdf",
+    "stavke": [
+      {
+        "vezba_id": 2,
+        "broj_serija": 3,
+        "broj_ponavljanja": 10,
+        "napomena": ""
+      },
+      {
+        "vezba_id": 2,
+        "broj_serija": 5,
+        "broj_ponavljanja": 10,
+        "napomena": ""
+      }
+    ],
+    "napomena": "adsf"
+  },
+  {
+    "id": 3,
+    "naziv": "dan 1",
+    "trener_id": 3,
+    "klijent_id": 5,
+    "datum": "1.1.1fn",
+    "stavke": [
+      {
+        "vezba_id": 3,
+        "broj_serija": 3,
+        "broj_ponavljanja": 10,
+        "napomena": ""
+      }
+    ],
+    "napomena": "blabal"
+  }
+]

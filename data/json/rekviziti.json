@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "naziv": "guma za razvlacenje",
+    "opis": "50kg limit",
+    "kolicina": 5
+  },
+  {
+    "id": 2,
+    "naziv": "flasica vode",
+    "opis": "0.5l",
+    "kolicina": 2
+  }
+]

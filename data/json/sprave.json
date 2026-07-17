@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "naziv": "Bench",
+    "opis": "Kupa",
+    "proizvodjac": "Sporting"
+  },
+  {
+    "id": 2,
+    "naziv": "bucica",
+    "opis": "5kg",
+    "proizvodjac": "sports"
+  }
+]

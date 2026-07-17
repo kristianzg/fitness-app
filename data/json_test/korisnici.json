@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "uloga": "administrator",
+    "korisnicko_ime": "admin",
+    "lozinka": "admin",
+    "ime": "Admin",
+    "prezime": "Sistem",
+    "email": "admin@fitness.rs"
+  },
+  {
+    "id": 2,
+    "uloga": "trener",
+    "korisnicko_ime": "pera",
+    "lozinka": "123",
+    "ime": "Pera",
+    "prezime": "Perić",
+    "email": "pera.novi@mail.com",
+    "specijalnost": "Snaga"
+  },
+  {
+    "id": 3,
+    "uloga": "klijent",
+    "korisnicko_ime": "mika",
+    "lozinka": "123",
+    "ime": "Mika",
+    "prezime": "Mikić",
+    "email": "mika@mail.com",
+    "datum_rodjenja": "01.01.2000"
+  },
+  {
+    "id": 4,
+    "uloga": "trener",
+    "korisnicko_ime": "laza",
+    "lozinka": "123",
+    "ime": "Laza",
+    "prezime": "Lazić",
+    "email": "l@m.com",
+    "specijalnost": ""
+  }
+]

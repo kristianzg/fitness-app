@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "klijent_id": 2,
+    "vrednost": 5,
+    "komentar": "dobra vezba",
+    "trening_id": 1,
+    "vezba_id": 1
+  },
+  {
+    "id": 2,
+    "klijent_id": 2,
+    "vrednost": 4,
+    "komentar": "solidna vezbe",
+    "trening_id": 1,
+    "vezba_id": 3
+  },
+  {
+    "id": 3,
+    "klijent_id": 5,
+    "vrednost": 2,
+    "komentar": "",
+    "trening_id": 3,
+    "vezba_id": 3
+  },
+  {
+    "id": 4,
+    "klijent_id": 5,
+    "vrednost": 3,
+    "komentar": "",
+    "trening_id": 2,
+    "vezba_id": 2
+  }
+]

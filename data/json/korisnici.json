@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "uloga": "administrator",
+    "korisnicko_ime": "admin",
+    "lozinka": "admin",
+    "ime": "Admin",
+    "prezime": "Sistem",
+    "email": "admin@fitness.rs"
+  },
+  {
+    "id": 2,
+    "uloga": "klijent",
+    "korisnicko_ime": "kris",
+    "lozinka": "123",
+    "ime": "Kristian",
+    "prezime": "ZGg",
+    "email": "kristian@gmail.com",
+    "datum_rodjenja": "17.1.2005"
+  },
+  {
+    "id": 3,
+    "uloga": "trener",
+    "korisnicko_ime": "milos",
+    "lozinka": "123",
+    "ime": "milos",
+    "prezime": "vukic",
+    "email": "mv@gmail.com",
+    "specijalnost": "Strength"
+  },
+  {
+    "id": 4,
+    "uloga": "trener",
+    "korisnicko_ime": "a",
+    "lozinka": "123",
+    "ime": "aleksandar",
+    "prezime": "pavlovic",
+    "email": "a@gmail.com",
+    "specijalnost": "1.1.2000"
+  },
+  {
+    "id": 5,
+    "uloga": "klijent",
+    "korisnicko_ime": "strax",
+    "lozinka": "123",
+    "ime": "strahinja",
+    "prezime": "mitic",
+    "email": "@gmail.com",
+    "datum_rodjenja": "11.2.2222"
+  }
+]

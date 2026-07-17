@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "naziv": "Push dan",
+    "trener_id": 2,
+    "klijent_id": 3,
+    "datum": "20.07.2026",
+    "stavke": [
+      {
+        "vezba_id": 1,
+        "broj_serija": 4,
+        "broj_ponavljanja": 8,
+        "napomena": ""
+      },
+      {
+        "vezba_id": 2,
+        "broj_serija": 3,
+        "broj_ponavljanja": 12,
+        "napomena": ""
+      }
+    ],
+    "napomena": "Zagrejati se 10 min"
+  }
+]
